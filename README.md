@@ -9,10 +9,12 @@
 [![Última Versão](https://img.shields.io/github/v/release/EdwilsonCruz/Husky-Grid-Releases?label=Vers%C3%A3o&color=6366f1&style=for-the-badge)](https://github.com/EdwilsonCruz/Husky-Grid-Releases/releases/latest)
 [![Windows](https://img.shields.io/badge/Windows-x64-0078D6?style=for-the-badge&logo=windows)](https://github.com/EdwilsonCruz/Husky-Grid-Releases/releases/latest)
 [![Linux](https://img.shields.io/badge/Linux-x64-FCC624?style=for-the-badge&logo=linux&logoColor=black)](https://github.com/EdwilsonCruz/Husky-Grid-Releases/releases/latest)
+[![YouTube](https://img.shields.io/badge/YouTube-HuskyGrid-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@HuskyGrid)
 [![Licença](https://img.shields.io/badge/Licen%C3%A7a-Propriet%C3%A1ria-475569?style=for-the-badge)](#-licen%C3%A7a-e-c%C3%B3digo-fonte)
 
 [Baixar Releases](https://github.com/EdwilsonCruz/Husky-Grid-Releases/releases/latest) •
 [Demonstração](#-demonstra%C3%A7%C3%A3o-visual) •
+[YouTube](https://www.youtube.com/@HuskyGrid) •
 [Recursos](#-principais-recursos) •
 [Instalação](#-instala%C3%A7%C3%A3o) •
 [Segurança](SECURITY.md) •
@@ -49,6 +51,8 @@ Este repositório é dedicado exclusivamente à **distribuição de instaladores
 ---
 
 ## Demonstração visual
+
+> 📺 **Mais vídeos e tutoriais:** Confira nosso canal oficial no YouTube em [**youtube.com/@HuskyGrid**](https://www.youtube.com/@HuskyGrid) para ver demonstrações, dicas e novidades do produto.
 
 ### 🎬 Uso na Prática: Sessões de Navegador e Jogos (Vídeo)
 

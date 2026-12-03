@@ -9,10 +9,12 @@
 [![Latest Release](https://img.shields.io/github/v/release/EdwilsonCruz/Husky-Grid-Releases?label=Release&color=6366f1&style=for-the-badge)](https://github.com/EdwilsonCruz/Husky-Grid-Releases/releases/latest)
 [![Windows](https://img.shields.io/badge/Windows-x64-0078D6?style=for-the-badge&logo=windows)](https://github.com/EdwilsonCruz/Husky-Grid-Releases/releases/latest)
 [![Linux](https://img.shields.io/badge/Linux-x64-FCC624?style=for-the-badge&logo=linux&logoColor=black)](https://github.com/EdwilsonCruz/Husky-Grid-Releases/releases/latest)
+[![YouTube](https://img.shields.io/badge/YouTube-HuskyGrid-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@HuskyGrid)
 [![License](https://img.shields.io/badge/License-Proprietary-475569?style=for-the-badge)](#-license-and-source-code)
 
 [Download Releases](https://github.com/EdwilsonCruz/Husky-Grid-Releases/releases/latest) •
 [Showcase](#-visual-showcase) •
+[YouTube](https://www.youtube.com/@HuskyGrid) •
 [Features](#-key-features) •
 [Installation](#-installation) •
 [Security](SECURITY.en.md) •
@@ -49,6 +51,8 @@ This repository is dedicated exclusively to **official installer releases and ch
 ---
 
 ## Visual Showcase
+
+> 📺 **More videos & tutorials:** Visit our official YouTube channel at [**youtube.com/@HuskyGrid**](https://www.youtube.com/@HuskyGrid) for product demos, tips, and updates.
 
 ### 🎬 In Action: Browser & Game Sessions (Video)
 
